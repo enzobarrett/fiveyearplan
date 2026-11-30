@@ -25,7 +25,7 @@ function App() {
             preferredRow: 4,
 
             headerBg: "#070c72",
-            headerColor: "#f2f0ea",
+            headerColor: "#f8f7f3",
             headerFontFamily: "altivo",
             headerFontSize: 65,
         },
