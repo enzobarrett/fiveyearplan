@@ -277,7 +277,7 @@ export default function FiveYearPlan({
                   component="div"
                   sx={{
                     pt: "6px",
-                    fontSize: 9,
+                    fontSize: 12,
                     fontWeight: 700,
                     letterSpacing: ".02em",
                     lineHeight: 1.2,
