@@ -9,7 +9,7 @@
 }
 @font-face {
     font-family:utopia-std;
-    src:url("utopia-std.woff2")format("woff2");
+    src:url("/utopia-std.woff2")format("woff2");
     font-display:auto;
     font-style:normal;
     font-weight:400;
