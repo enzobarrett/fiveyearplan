@@ -22,12 +22,26 @@ function App() {
             startYear: 2028,
             startSeason: "FALL",
             duration: 11,
-            preferredRow: 4,
+            preferredRow: 3,
 
             headerBg: "#070c72",
             headerColor: "#f8f7f3",
             headerFontFamily: "altivo",
             headerFontSize: 65,
+        },
+        {
+            id: "cpa",
+            title: "CPA",
+            startYear: 2026,
+            startSeason: "SUMMER",
+            duration: 4,
+            preferredRow: 4,
+
+            headerBg: "#008b94",
+            headerColor: "#ffffff",
+            headerFontFamily: "utopia-std",
+            headerFontSize: 65,
+            headerPaddingTop: ".15em"
         },
     ];
 
