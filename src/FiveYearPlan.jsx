@@ -259,7 +259,6 @@ export default function FiveYearPlan({
                       lineHeight: 1.25,
                       overflow: "hidden",
                       overflowWrap: "anywhere",
-                        paddingTop: block.headerPaddingTop || 0,
                     }}
                   >
                     {block.title}

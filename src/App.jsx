@@ -41,7 +41,7 @@ function App() {
             headerColor: "#ffffff",
             headerFontFamily: "utopia-std",
             headerFontSize: 65,
-            headerPaddingTop: ".15em"
+            headerFontWeight: 500,
         },
     ];
 
